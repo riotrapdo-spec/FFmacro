@@ -1,0 +1,6 @@
+[Macro]
+Name=FF_Headshot
+Trigger=UI Click (X=80%, Y=60%)
+Action=Swipe (Start X=80%, Start Y=60%, End X=80%, End Y=20%, Duration=50ms, Delay=400ms)
+Constraint=App in Foreground (com.dts.freefireth)
+Enabled=True
